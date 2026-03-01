@@ -3,7 +3,7 @@ I'm Elias, an aspiring Software Engineer. Currently delving into the realms of W
 
 🚀 MyToolbox:
 - **Programming Languages:** C, C++, TypeScript, Python, Go
-- **Other Tools and Technologies:** Node.js, Express.js, NestJS, React.js, Svelte, Django, Flask, HTML, CSS, Tailwind CSS, Docker, Kubernates, Ansible
+- **Other Tools and Technologies:** Node.js, Express.js, NestJS, React.js, Svelte, Django, Flask, HTML, CSS, Tailwind CSS, Docker, Kubernates, Ansible, n8n
 <!--
 **Elias-Belkheiri/Elias-Belkheiri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
