@@ -1,5 +1,5 @@
 ### Hi there 👋
-I'm Elias, an AI Software Engineer. Currently delving into the realms of Web Development, Low-Level Programming, and Machine Learning.
+I'm Elias, an AI Engineer building reliable AI agents, retrieval systems, and AI-powered products. Python, LLMs, MCP, RAG and agent evaluation.
 
 🚀 MyToolbox:
 - **Programming Languages:** C, C++, TypeScript, Python, Go
